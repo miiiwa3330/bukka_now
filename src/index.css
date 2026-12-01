@@ -1436,6 +1436,26 @@ body.detailed-view-active {
   color: var(--ink-subtle);
 }
 
+.footer-social {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 0.9rem;
+}
+
+.app-footer .footer-social a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ink-muted);
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.app-footer .footer-social a:hover {
+  color: var(--ink-black);
+}
+
 @media (max-width: 640px) {
   .app-footer {
     padding: 1.25rem 1rem 1rem;
